@@ -1,0 +1,70 @@
+# ============================================================
+# LendWise - Root Git Ignore
+# ============================================================
+
+# ------------------------------------------------------------
+# Laravel Backend
+# ------------------------------------------------------------
+
+# Environment / secrets
+lendwise backend/.env
+lendwise backend/.env.*
+!lendwise backend/.env.example
+
+# Laravel generated files
+lendwise backend/storage/logs/*
+lendwise backend/storage/framework/cache/*
+lendwise backend/storage/framework/sessions/*
+lendwise backend/storage/framework/views/*
+lendwise backend/storage/app/*
+!lendwise backend/storage/app/.gitignore
+
+# Laravel cache
+lendwise backend/bootstrap/cache/*
+!lendwise backend/bootstrap/cache/.gitignore
+
+# Dependencies
+lendwise backend/vendor/
+
+# Testing / local files
+lendwise backend/.phpunit.result.cache
+
+
+# ------------------------------------------------------------
+# Flutter
+# ------------------------------------------------------------
+
+# Dart / Flutter generated files
+lendwise_flutter/.dart_tool/
+lendwise_flutter/.packages
+lendwise_flutter/.pub/
+lendwise_flutter/build/
+lendwise_flutter/.flutter-plugins
+lendwise_flutter/.flutter-plugins-dependencies
+
+# Flutter environment / secrets
+lendwise_flutter/.env
+lendwise_flutter/.env.*
+!lendwise_flutter/.env.example
+
+# Android generated files
+lendwise_flutter/android/.gradle/
+lendwise_flutter/android/app/build/
+lendwise_flutter/android/.cxx/
+
+# iOS generated files
+lendwise_flutter/ios/Pods/
+lendwise_flutter/ios/.symlinks/
+lendwise_flutter/ios/Flutter/ephemeral/
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

@@ -1,0 +1,59 @@
+name: lendwise_flutter
+description: LendWise Microfinance Group Lending App
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management
+  flutter_riverpod: ^2.5.1
+  riverpod_annotation: ^2.3.5
+
+  # Navigation
+  go_router: ^13.2.0
+
+  # HTTP client
+  dio: ^5.4.3
+
+  # Secure storage — token
+  flutter_secure_storage: ^9.0.0
+
+  # Image
+  cached_network_image: ^3.3.1
+  image_picker: ^1.0.7
+
+  # Charts
+  fl_chart: ^0.67.0
+
+  # UI helpers
+  shimmer: ^3.0.0
+  toastification: ^2.1.0
+  pull_to_refresh: ^2.0.0
+  intl: ^0.19.0
+  flutter_dotenv: ^5.1.0
+  connectivity_plus: ^6.0.3
+  permission_handler: ^11.3.1
+  google_fonts: ^6.2.1
+
+  # Icons
+  cupertino_icons: ^1.0.8
+  iconsax: ^0.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  build_runner: ^2.4.9
+  riverpod_generator: ^2.4.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/icons/
+    - .env
